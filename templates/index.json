@@ -57,7 +57,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><strong>BLACK FRIDAY ENDS TONIGHT</strong></p>",
+                "text": "<p><strong>NEW PTARMIGAN PRO</strong></p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -84,7 +84,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<h1>LAST CHANCE TO SAVE UP TO 40%!&nbsp;</h1>",
+                "text": "<h1>OUR BEST JUST GOT BETTER!</h1>",
                 "width": "fit-content",
                 "max_width": "none",
                 "alignment": "left",
@@ -118,7 +118,7 @@
           "name": "t:names.button",
           "settings": {
             "label": "Shop Now",
-            "link": "https://skre.ca/collections/shop",
+            "link": "https://skre.ca/products/ptarmigan-850-down-jacket-pro?variant=51999060590877",
             "open_in_new_tab": false,
             "style_class": "button",
             "width": "fit-content",
