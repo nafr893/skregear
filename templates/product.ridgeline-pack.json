@@ -351,6 +351,7 @@
                           "type": "review",
                           "name": "t:names.product_review_stars",
                           "settings": {
+                            "anchor_link": "",
                             "stars_style": "shaded_with_numbers",
                             "show_number": true,
                             "rating_color": "primary",
@@ -857,6 +858,29 @@
                 "visibility": "both"
               },
               "blocks": {
+                "video_TFrmWB": {
+                  "type": "video",
+                  "name": "t:names.video",
+                  "settings": {
+                    "source": "url",
+                    "video_url": "https://www.youtube.com/watch?v=DvsmzqkZ64g&feature=youtu.be",
+                    "video_autoplay": false,
+                    "video_loop": true,
+                    "alt": "",
+                    "custom_width": 100,
+                    "custom_width_mobile": 100,
+                    "aspect_ratio": "auto",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
                 "performance_akMkpB": {
                   "type": "performance",
                   "name": "Performance Stats",
@@ -1020,6 +1044,7 @@
                 }
               },
               "block_order": [
+                "video_TFrmWB",
                 "performance_akMkpB",
                 "accordion_rrP6VP"
               ]
@@ -1212,6 +1237,7 @@
               "type": "review",
               "name": "t:names.product_review_stars",
               "settings": {
+                "anchor_link": "",
                 "stars_style": "shaded",
                 "show_number": true,
                 "rating_color": "primary",
