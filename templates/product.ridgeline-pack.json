@@ -817,6 +817,29 @@
                 "group_cwBAzx"
               ]
             },
+            "video_eikHML": {
+              "type": "video",
+              "name": "t:names.video",
+              "settings": {
+                "source": "url",
+                "video_url": "https://www.youtube.com/watch?v=DvsmzqkZ64g&feature=youtu.be",
+                "video_autoplay": false,
+                "video_loop": true,
+                "alt": "",
+                "custom_width": 100,
+                "custom_width_mobile": 100,
+                "aspect_ratio": "16/9",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
             "group_GYcrii": {
               "type": "group",
               "name": "t:names.group",
@@ -1033,6 +1056,7 @@
             "variant_picker_R3rGDr",
             "group_PVVzji",
             "group_yqJU4e",
+            "video_eikHML",
             "group_GYcrii"
           ]
         }
