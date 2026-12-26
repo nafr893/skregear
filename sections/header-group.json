@@ -17,6 +17,7 @@
         "announcement_6zm8Xe": {
           "type": "_announcement",
           "name": "t:names.announcement",
+          "disabled": true,
           "settings": {
             "text": "DUE TO HIGH DEMAND: EXPECT SHIPPING DELAYS ON T-SHIRTS & HOODIES",
             "link": "",
