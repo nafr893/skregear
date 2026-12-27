@@ -17,6 +17,7 @@
         "announcement_6zm8Xe": {
           "type": "_announcement",
           "name": "t:names.announcement",
+          "disabled": true,
           "settings": {
             "text": "CANADA DAY - ONE-DAY-ONLY SALE",
             "link": "",
